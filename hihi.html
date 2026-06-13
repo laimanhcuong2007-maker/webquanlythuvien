@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Quản lý thư viện</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>QUẢN LÝ THƯ VIỆN</h1>
+    <div class="container">
+        <input type="text" id="bookInput" placeholder="Tên sách">
+        <button onclick="addBook()">Thêm sách</button>
+    </div>
+    <div class="container">
+        <input type="text" id="searchInput" placeholder="Tìm sách">
+        <button onclick="searchBook()">Tìm kiếm</button>
+        <button onclick="displayAll()">Hiển thị tất cả</button>
+    </div>
+    <p><strong>Tổng số sách: <span id="totalBooks">0</span></strong></p>
+    <ul id="bookList"></ul>
+
+    <script src="hihi.js"></script>
+</body>
+</html>

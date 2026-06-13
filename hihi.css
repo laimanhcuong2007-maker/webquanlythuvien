@@ -1,0 +1,17 @@
+body { 
+    font-family: Arial, sans-serif; 
+    text-align: center; 
+    padding: 20px; 
+}
+.container { 
+    margin-top: 20px; 
+}
+input, button { 
+    padding: 8px; 
+    margin: 5px; 
+}
+#bookList { 
+    margin-top: 20px; 
+    text-align: left; 
+    display: inline-block; 
+}
